@@ -1,0 +1,22 @@
+# IDE والمحررات
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# نظام التشغيل
+.DS_Store
+Thumbs.db
+
+# ملفات السجل
+*.log
+npm-debug.log*
+
+# المجلدات المؤقتة
+node_modules/
+.cache/
+
+# ملفات البيئة
+.env
+.env.local
